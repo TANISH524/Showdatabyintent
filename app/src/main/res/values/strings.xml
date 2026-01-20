@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Sunday_Practice</string>
+    <string name="Login">Login_Page</string>
+    <string name="username">Password</string>
+    <string name="sign">Sign_up</string>
+</resources>
